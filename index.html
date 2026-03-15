@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>𝔾𝕚𝕗𝕥</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🔐 LOGIN SCREEN -->
+<div id="loginScreen">
+    <h2>Enter Password ❤️</h2>
+    <input type="password" id="password" placeholder="Enter Nikname">
+    <button onclick="checkPassword()">Open</button>
+    <p id="error" style="color:red;"></p>
+</div>
+
+<!-- 💖 MAIN CONTENT -->
+<div id="mainContent" style="display:none;">
+    <h1>Welcome Shreshti ji ❤️</h1>
+
+    <div class="timeline">
+        <p><a href="see.html" target="_blank">👀 First time I see you</a></p>
+        <p><a href="chat.html" target="_blank">💬 First chat</a></p>
+        <p><a href="letter.html" target="_blank">😊 First letter from me</a></p>
+        <p><a href="fight.html" target="_blank">❤️ Our First fight</a></p>
+        <p><a href="wait.html" target="_blank">😢 I am waiting for your letter</a></p>
+        <p>💖 I LOVE YOU 💖</p>
+    </div>
+
+    <button onclick="showFinal()">Continue...</button>
+</div>
+
+<!-- 💍 FINAL SCENE -->
+<div id="finalScene">
+
+    <!-- typing effect yaha show hoga -->
+    <div id="proposalText"></div>
+    <button class="yesBtn" onclick="accepted()">❤️ YES</button>
+    <button class="noBtn" id="noBtn">😈 I Think Again</button>
+
+</div>
+
+<!-- 🎵 MUSIC -->
+<audio id="bgMusic" src="r.mp3" loop></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>

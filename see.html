@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proposal</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial,sans-serif;
+color:white;
+text-align:center;
+background:linear-gradient(270deg,#ff4e50,#ff758c,#ff7eb3);
+background-size:600% 600%;
+animation:bgMove 10s ease infinite;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+/* Typing text */
+#proposalText{
+font-size:40px;
+width:80%;
+border-right:3px solid white;
+white-space:pre-wrap;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="proposalText"></div>
+
+<script>
+
+/* Typing Proposal */
+
+var proposal=`💍
+
+Shreshti... 💖
+
+Jevha mi tula pahilyanda pahila,
+tevha majha man tujhyavar harvla...
+
+Haluhalu tu majhya ayushyacha
+khup important part zalis...
+
+Majha dil fakta tujhyasathi dhadakta ❤️
+
+Kya tu majhya ayushyacha
+hamesha wala part baneshil?`;
+
+var index=0;
+
+function typeProposal(){
+
+let el=document.getElementById("proposalText");
+el.innerHTML="";
+
+function type(){
+
+if(index<proposal.length){
+el.innerHTML+=proposal.charAt(index);
+index++;
+setTimeout(type,40);
+}
+
+}
+
+type();
+
+}
+
+typeProposal();
+
+</script>
+
+</body>
+</html>
